@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:13:10.677Z",
+  "generated_at": "2026-12-02T09:13:13.516Z",
   "items": {
     "problem:239": {
       "kind": "problem",
@@ -52,6 +52,19 @@
       "last_pushed_at": "2026-02-12T11:11:04.517Z",
       "language": "python",
       "lines": 6
+    },
+    "problem:237": {
+      "kind": "problem",
+      "id": "237",
+      "title": "Convert RGB Image to Grayscale",
+      "difficulty": "easy",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/237",
+      "path": "problems/0237-convert-rgb-image-to-grayscale",
+      "first_solved_at": "2026-07-23T06:46:38.730Z",
+      "last_pushed_at": "2026-07-23T06:46:38.730Z",
+      "language": "python",
+      "lines": 46
     }
   }
 }
