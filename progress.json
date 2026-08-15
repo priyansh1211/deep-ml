@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:13:25.245Z",
+  "generated_at": "2026-12-02T09:13:28.225Z",
   "items": {
     "problem:239": {
       "kind": "problem",
@@ -146,6 +146,32 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-08-13T06:27:59.307Z",
       "last_pushed_at": "2026-08-13T06:27:59.307Z"
+    },
+    "problem:83": {
+      "kind": "problem",
+      "id": "83",
+      "title": "Dot Product Calculator",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/83",
+      "path": "problems/0083-dot-product-calculator",
+      "first_solved_at": "2026-08-15T18:49:13.648Z",
+      "last_pushed_at": "2026-08-15T18:49:13.648Z",
+      "language": "python",
+      "lines": 18
+    },
+    "problem:1268": {
+      "kind": "problem",
+      "id": "1268",
+      "title": "Tensor Puzzle: Ones Vector from First Principles",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1268",
+      "path": "problems/1268-tensor-puzzle-ones-vector-from-first-principles",
+      "first_solved_at": "2026-08-15T20:04:27.915Z",
+      "last_pushed_at": "2026-08-15T20:04:27.915Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
