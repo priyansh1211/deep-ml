@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:13:36.932Z",
+  "generated_at": "2026-12-02T09:35:31.014Z",
   "items": {
     "problem:239": {
       "kind": "problem",
@@ -196,6 +196,19 @@
       "path": "problems/0331-check-linear-independence-of-vectors",
       "first_solved_at": "2026-09-04T09:42:08.839Z",
       "last_pushed_at": "2026-09-04T09:42:08.839Z",
+      "language": "python",
+      "lines": 20
+    },
+    "problem:70": {
+      "kind": "problem",
+      "id": "70",
+      "title": "Calculate Image Brightness",
+      "difficulty": "easy",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/70",
+      "path": "problems/0070-calculate-image-brightness",
+      "first_solved_at": "2026-12-02T09:35:37.595Z",
+      "last_pushed_at": "2026-12-02T09:35:37.595Z",
       "language": "python",
       "lines": 20
     }

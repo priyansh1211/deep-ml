@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**16** solved · 10 problems · 0 labs · 5 math · 1 intuition
+**17** solved · 11 problems · 0 labs · 5 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Apply Zero Padding to an Image](https://www.deep-ml.com/problems/239) | easy | 2026-11-04 | [solution](problems/0239-apply-zero-padding-to-an-image) |
+| [Calculate Image Brightness](https://www.deep-ml.com/problems/70) | easy | 2026-12-02 | [solution](problems/0070-calculate-image-brightness) |
 | [Check Linear Independence of Vectors](https://www.deep-ml.com/problems/331) | easy | 2026-09-04 | [solution](problems/0331-check-linear-independence-of-vectors) |
 | [Convert RGB Image to Grayscale](https://www.deep-ml.com/problems/237) | easy | 2026-07-23 | [solution](problems/0237-convert-rgb-image-to-grayscale) |
 | [Create and Inspect a Tensor](https://www.deep-ml.com/problems/1220) | easy | 2026-12-01 | [solution](problems/1220-create-and-inspect-a-tensor) |
