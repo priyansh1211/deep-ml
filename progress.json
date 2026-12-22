@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:45:15.391Z",
+  "generated_at": "2026-12-22T17:19:21.097Z",
   "items": {
     "problem:239": {
       "kind": "problem",
@@ -276,6 +276,19 @@
       "last_pushed_at": "2026-12-15T12:17:53.911Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:1943": {
+      "kind": "problem",
+      "id": "1943",
+      "title": "Histogram Equalization of an 8-bit Image",
+      "difficulty": "easy",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/1943",
+      "path": "problems/1943-histogram-equalization-of-an-8-bit-image",
+      "first_solved_at": "2026-12-22T17:19:15.945Z",
+      "last_pushed_at": "2026-12-22T17:19:15.945Z",
+      "language": "python",
+      "lines": 31
     }
   }
 }
