@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:19:21.097Z",
+  "generated_at": "2026-12-23T07:38:04.079Z",
   "items": {
     "problem:239": {
       "kind": "problem",
@@ -23,9 +23,9 @@
       "url": "https://www.deep-ml.com/problems/1220",
       "path": "problems/1220-create-and-inspect-a-tensor",
       "first_solved_at": "2026-12-01T11:15:30.358Z",
-      "last_pushed_at": "2026-12-01T11:15:30.358Z",
+      "last_pushed_at": "2026-12-23T07:38:02.458Z",
       "language": "python",
-      "lines": 8
+      "lines": 7
     },
     "intuition:fair-share": {
       "kind": "intuition",
