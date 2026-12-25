@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**23** solved · 14 problems · 0 labs · 5 math · 4 intuition
+**24** solved · 15 problems · 0 labs · 5 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -24,6 +24,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Grayscale Image Contrast Calculator](https://www.deep-ml.com/problems/82) | easy | 2026-12-11 | [solution](problems/0082-grayscale-image-contrast-calculator) |
 | [Histogram Equalization of an 8-bit Image](https://www.deep-ml.com/problems/1943) | easy | 2026-12-22 | [solution](problems/1943-histogram-equalization-of-an-8-bit-image) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-08-16 | [solution](problems/0001-matrix-vector-dot-product) |
+| [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2026-12-25 | [solution](problems/0003-reshape-matrix) |
 | [Tensor Puzzle: Ones Vector from First Principles](https://www.deep-ml.com/problems/1268) | easy | 2026-08-15 | [solution](problems/1268-tensor-puzzle-ones-vector-from-first-principles) |
 | [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-08-12 | [solution](problems/0121-vector-element-wise-sum) |
 
